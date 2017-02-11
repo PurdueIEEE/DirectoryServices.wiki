@@ -1,3 +1,4 @@
+```
 // Inject to a WebView or in Chrome, run this, export text and parse.
 let scrape = function() {
 	$('.member-modal').each(function(l) { 
@@ -6,3 +7,4 @@ let scrape = function() {
 		}); 
 	});
 };
+```
